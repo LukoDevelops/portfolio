@@ -2,9 +2,13 @@
 
 Personal portfolio for Lukas Zemolochinas / LukoDevelops, with interactive 3D artwork, selected projects, and an animated editorial layout.
 
+### December 1, 2026 update
+
+The career journey now opens with Junior Software Engineer at Sixth Summit Development Inc. (December 2026 to present), listed without a description. The passport reflects the new role, and the downloadable resume and cover letter in `public/documents/` are the December 2026 versions.
+
 ### October 6, 2026 career refresh
 
-The portfolio now leads with cross-industry experience in business ownership, client relationships, operations, sales, design, analytics, and technology. Historical job titles stay accurate. All six roles sit in one expandable career journey; education states that University of London coursework, credits, and the final project are complete, with results and the formal degree award pending until December 2026. Toronto Mississauga is transfer coursework without a degree.
+The portfolio now leads with cross-industry experience in business ownership, client relationships, operations, sales, design, analytics, and technology. Historical job titles stay accurate. All seven roles sit in one expandable career journey; education states that University of London coursework, credits, and the final project are complete, with results and the formal degree award pending until December 2026. Toronto Mississauga is transfer coursework without a degree.
 
 Visitors can explore four career perspectives, six industry families with 25 selectable sector contexts, four skill groups, and an interactive working-method console. Family and sector choices reveal confirmed client/work context; their career links open and focus the relevant experience entry. The 3D keyboard connects to a mix of professional and technical skills. The atlas uses a compact two-column family directory on phones. A shared, softly faceted medallion with a custom rounded L is used in the header, atlas, passport, favicon, and social card; the sculpted keyboard remains an interactive feature. The green ticker is straight with explicit vertical clearance. The original scene artwork, cursor preferences, animation pause, responsive project catalogue, and accessible native project dialogs remain in place.
 

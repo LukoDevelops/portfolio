@@ -263,6 +263,15 @@ export const industryFamilies = [
 
 export const experience = [
   {
+    company: "Sixth Summit Development Inc.",
+    role: "Junior Software Engineer",
+    period: "Dec 2026 — Present",
+    location: "Kelowna, British Columbia · Remote from Cobourg, Ontario",
+    tags: [] as string[],
+    description: "",
+    points: [] as string[],
+  },
+  {
     company: "Skyline Dynamics Inc.",
     role: "Founder",
     period: "Mar 2025 — Sep 2026",

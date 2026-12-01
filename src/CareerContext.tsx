@@ -9,7 +9,7 @@ const CareerContext = createContext<{
 
 export function CareerProvider({ children }: { children: ReactNode }) {
   const [expanded, setExpanded] = useState<string | null>(
-    experience[0].company,
+    (experience.find((job) => job.points.length > 0) ?? experience[0]).company,
   );
   const openExperience = (company: string) => {
     setExpanded(company);

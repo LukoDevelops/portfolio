@@ -270,9 +270,9 @@ export function ExperienceJourney() {
             <div>
               <BriefcaseBusiness size={15} />
               <span>
-                Open to opportunities
+                Junior Software Engineer
                 <br />
-                across industries
+                at Sixth Summit
               </span>
             </div>
             <a
@@ -309,14 +309,18 @@ export function ExperienceJourney() {
                   {expanded === job.company ? "−" : "+"}
                 </span>
               </button>
-              <div className="journey-summary">
-                <p>{job.description}</p>
-                <div className="journey-tags">
-                  {job.tags.map((tag) => (
-                    <span key={tag}>{tag}</span>
-                  ))}
+              {(job.description || job.tags.length > 0) && (
+                <div className="journey-summary">
+                  {job.description && <p>{job.description}</p>}
+                  {job.tags.length > 0 && (
+                    <div className="journey-tags">
+                      {job.tags.map((tag) => (
+                        <span key={tag}>{tag}</span>
+                      ))}
+                    </div>
+                  )}
                 </div>
-              </div>
+              )}
               <div
                 className="journey-expanded"
                 id={`job-detail-${index}`}
@@ -326,11 +330,13 @@ export function ExperienceJourney() {
                   <MapPin size={13} />
                   {job.location}
                 </span>
-                <ul>
-                  {job.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
+                {job.points.length > 0 && (
+                  <ul>
+                    {job.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                )}
                 {"note" in job && <small>{job.note}</small>}
               </div>
             </article>
