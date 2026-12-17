@@ -346,17 +346,14 @@ export function ExperienceJourney() {
       <div className="education-panel">
         <div className="education-title">
           <CalendarDays size={23} />
-          <span className="eyebrow">EDUCATION / THE NEXT MILESTONE</span>
+          <span className="eyebrow">EDUCATION / MILESTONE REACHED</span>
         </div>
         <div>
           <h3>University of London</h3>
-          <p>
-            BSc Computer Science · All coursework, credits, and final project
-            completed.
-          </p>
+          <p>BSc Computer Science · Sep 2023 — Dec 2026</p>
           <span className="education-status">
-            <span className="status-dot" /> Results & formal degree award
-            pending · Expected December 2026
+            <span className="status-dot" /> First Class Honours · Degree
+            awarded
           </span>
         </div>
         <div className="education-transfer">

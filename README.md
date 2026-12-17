@@ -2,6 +2,10 @@
 
 Personal portfolio for Lukas Zemolochinas / LukoDevelops, with interactive 3D artwork, selected projects, and an animated editorial layout.
 
+### December 17, 2026 update
+
+The University of London BSc Computer Science has been awarded with First Class Honours. The education panel, the About facts and the AI Study Companion case study now say so, and the downloadable resume and cover letter in `public/documents/` are the updated December 17 versions.
+
 ### December 1, 2026 update
 
 The career journey now opens with Junior Software Engineer at Sixth Summit Development Inc. (December 2026 to present), listed without a description. The passport reflects the new role, and the downloadable resume and cover letter in `public/documents/` are the December 2026 versions.

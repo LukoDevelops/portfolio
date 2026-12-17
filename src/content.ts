@@ -516,7 +516,7 @@ export const caseStudies = {
       },
       {
         title: "My work",
-        text: "An original application developed for the CM3070 final project, with document import, local English transcription, OCR, source-linked revision and saved practice progress. I completed the project alongside all required coursework and credits; university results and the formal degree award are pending, expected in December 2026.",
+        text: "An original application developed for the CM3070 final project, with document import, local English transcription, OCR, source-linked revision and saved practice progress. The project was the capstone of my BSc Computer Science, which was awarded with First Class Honours.",
       },
       {
         title: "Software evidence",
