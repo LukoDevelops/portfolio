@@ -1146,7 +1146,7 @@ function App() {
                 </div>
                 <div>
                   <small>EDUCATION</small>
-                  <span>CS coursework complete · Degree pending</span>
+                  <span>BSc Computer Science · First Class Honours</span>
                 </div>
                 <div>
                   <small>CURRENT INTERESTS</small>
